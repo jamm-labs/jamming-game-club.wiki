@@ -33,6 +33,15 @@ You can hit remix on these games to look at the code and make your own version o
 * [Sonic Pi](http://sonic-pi.net/)
 * [BFXR](http://www.bfxr.net/) 
 
+### Sharing Teaching and Learning Tips for Game Making Clubs 
+
+Issues include:
+
+* Helping learners transition from visual coding to text coding
+* Making our learning environment as accessible and appealing as possible 
+* Using physical assets to support concept learning. 
+
+There is a seperate wiki page here with more information on this aspect of the club. 
 
 ## Links to other Useful Resources
 
