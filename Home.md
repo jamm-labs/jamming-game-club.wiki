@@ -2,6 +2,13 @@ Welcome to the mozilla_html5_game_clubs wiki!
 
 This is a Welcome page with links or suggested links to pages to contain all of the knowledge we create as part of our Game Making Clubs. 
 
+## Phaser Activities and Sample Games in Thimble
+
+You can hit remix on these games to look at the code and make your own version of them. If you want to create a simple 'boilerplate' game in Thimble please add it here. 
+
+* [Phaser Platform Game Tutorial from Richard and Alvin](https://thimbleprojects.org/piratepete/334344/)
+* [zNumbers by Emanuele Feronato](https://thimbleprojects.org/piratepete/334358/)
+
 ## HTML5 Game Making Links
 
 * [Phaser Platform Game Tutorial](https://phaser.io/tutorials/making-your-first-phaser-game)
