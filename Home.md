@@ -20,3 +20,5 @@ You can hit remix on these games to look at the code and make your own version o
 * [Web Literacy Map](https://learning.mozilla.org/en-US/web-literacy/): A framework for entry-level web literacy & 21st Century skills, which also provides access to teaching activities sorted by category.
 
 * [Mozilla Teaching Activities](https://learning.mozilla.org/en-US/activities) A series of teaching activities for teaching (and learning) created by the Mozilla Foundation, covering everything from basic web literacy and privacy to JavaScript and hacking Minecraft. 
+
+* [Introduction to Game Development for the Web](https://developer.mozilla.org/en-US/docs/Games/Introduction): This is a very comprehensive overview of the technologies involved in web games and some great tutorials. 
