@@ -41,7 +41,7 @@ Issues include:
 * Making our learning environment as accessible and appealing as possible 
 * Using physical assets to support concept learning. 
 
-There is a seperate wiki page here with more information on this aspect of the club. 
+There is a [separate wiki page here with more information on this aspect of the club](Teaching-and-Learning-Tips-for-Game-Making-Clubs). 
 
 ## Links to other Useful Resources
 
