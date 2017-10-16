@@ -1,6 +1,9 @@
 Welcome to the mozilla_html5_game_clubs wiki!
 
 This is a Welcome page with links or suggested links to pages to contain all of the knowledge we create as part of our Game Making Clubs. 
+
+As you can see there are many different paths available to make useful things for games. So feel free to be drawn to your area of interest and help us out by adding information. 
+
 ## Starter Games / Thimble Tutorials
 
 If you want to create a simple 'boilerplate' game in Thimble please add it here. 
@@ -17,6 +20,19 @@ You can hit remix on these games to look at the code and make your own version o
 * [Phaser Platform Game Tutorial](https://phaser.io/tutorials/making-your-first-phaser-game)
 * [2D breakout game using Phaser](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_breakout_game_Phaser)
 * [Belen's Make a Platform Game tutorial](https://hacks.mozilla.org/2017/04/html5-games-workshop-make-a-platformer-game-with-javascript/)
+
+## Creating Game Assets
+
+### Pixel Art
+
+* Piskel Online
+* Gimp
+
+### Digital Audio 
+
+* [Sonic Pi](http://sonic-pi.net/)
+* [BFXR](http://www.bfxr.net/) 
+
 
 ## Links to other Useful Resources
 
