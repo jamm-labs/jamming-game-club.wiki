@@ -4,6 +4,7 @@ Our current project has a retro feel. This allows us to really get into the deta
 
 * [ Creating a NES themed game and what rules they broke for the game Shovel Knight](https://www.gamasutra.com/blogs/DavidDAngelo/20140625/219383/Breaking_the_NES_for_Shovel_Knight.php)
 * [Scanning and resizing drawn backgrounds](Scanning-and-Resizing-Drawn-Backgrounds)
+* [Going Old School: Making Games With a Retro Aesthetic](https://gamedevelopment.tutsplus.com/articles/going-old-school-making-games-with-a-retro-aesthetic--gamedev-3567)
 
 ## Fun Pixel Art (ideally open to be remixed)
 
@@ -16,4 +17,5 @@ Open Game art has some great work in there that can be downloaded and remixed. H
 * [Zelda Sprites](https://www.spriters-resource.com/nes/legendofzelda/)
 
 * [Super Mario 3 Sprites ](https://www.spriters-resource.com/fullview/4230/)
+* [2D will never die](http://2dwillneverdie.com): A lot of these graphics are huge but they look great!
 
