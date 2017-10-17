@@ -23,6 +23,8 @@ You can hit remix on these games to look at the code and make your own version o
 
 ## Creating Game Assets
 
+### [Game Art Gallery and Tips](Game-Art-Gallery-and-Tips) 
+
 ### Pixel Art
 
 * Piskel Online
