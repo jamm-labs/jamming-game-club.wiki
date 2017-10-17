@@ -11,6 +11,7 @@ Our current project has a retro feel. This allows us to really get into the deta
 Open Game art has some great work in there that can be downloaded and remixed. Here is a list of some of our favourites.
 
 * [Characters for dungeons game on Open Game Art](https://opengameart.org/sites/default/files/tiles_tiny_sample_2.png)
+* [Kenny's Platformer Pack](https://opengameart.org/content/platformer-art-complete-pack-often-updated): Credit is due to Kenny.nl, what a fantastic free pack of graphics for platform games
 * [NES games sprites](https://www.spriters-resource.com/nes/): Most NES have sprites less than 32x16 
 * [Zelda Sprites](https://www.spriters-resource.com/nes/legendofzelda/)
 * [Super Mario 3 Sprites ](https://www.spriters-resource.com/fullview/4230/)
