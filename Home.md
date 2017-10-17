@@ -27,10 +27,10 @@ You can hit remix on these games to look at the code and make your own version o
 
 ### Pixel Art
 
-* Piskel Online
-* Gimp
+* [Piskel Online Editor - especially for pixel art](piskelapp.com)
+* [Gimp - free offline image editor](https://www.gimp.org/)
 
-### Digital Audio 
+### Digital Audio Tools 
 
 * [Sonic Pi](http://sonic-pi.net/)
 * [BFXR](http://www.bfxr.net/) 
