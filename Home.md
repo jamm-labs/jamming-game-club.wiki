@@ -4,6 +4,7 @@ This is a Welcome page with links or suggested links to pages to contain all of 
 
 As you can see there are many different paths available to make useful things for games. So feel free to be drawn to your area of interest and help us out by adding information. 
 
+### HTML5 Games
 ## Starter Games / Thimble Tutorials
 
 If you want to create a simple 'boilerplate' game in Thimble please add it here. 
@@ -14,6 +15,10 @@ If you want to create a simple 'boilerplate' game in Thimble please add it here.
 
 You can hit remix on these games to look at the code and make your own version of them. 
 * [zNumbers by Emanuele Feronato](https://thimbleprojects.org/piratepete/334358/)
+
+## Other HTML5 Games
+
+* [Lands of LoRez- a game that fits into 32x32 pixels](https://gamejolt.com/games/lands-of-lorez/27439) 
 
 ## HTML5 Game Making Links
 
