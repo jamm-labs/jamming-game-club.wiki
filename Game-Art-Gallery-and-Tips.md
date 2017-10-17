@@ -11,11 +11,7 @@ Our current project has a retro feel. This allows us to really get into the deta
 Open Game art has some great work in there that can be downloaded and remixed. Here is a list of some of our favourites.
 
 * [Characters for dungeons game on Open Game Art](https://opengameart.org/sites/default/files/tiles_tiny_sample_2.png)
-
 * [NES games sprites](https://www.spriters-resource.com/nes/): Most NES have sprites less than 32x16 
-
 * [Zelda Sprites](https://www.spriters-resource.com/nes/legendofzelda/)
-
 * [Super Mario 3 Sprites ](https://www.spriters-resource.com/fullview/4230/)
 * [2D will never die](http://2dwillneverdie.com): A lot of these graphics are huge but they look great!
-
