@@ -1,4 +1,4 @@
-##Notes by Mick. 
+## Notes by Mick. 
 
 There are probably many ways of doing this. Here's one way. I had a lot of drawn backgrounds that could be used for games. I did the following steps. 
 
