@@ -21,6 +21,12 @@ There is a [separate wiki page here with more information on this aspect of the 
 
 * [Introduction to Game Development for the Web](https://developer.mozilla.org/en-US/docs/Games/Introduction): This is a very comprehensive overview of the technologies involved in web games and some great tutorials. 
 
+## Creating Game Assets
+
+One of the most engaging aspects of making Web Games is the diversity of the different things we need to make to include in our games. This can include sounds, graphics and of course our stories. 
+
+There is a wiki page which [lists resources and workshop tips for creating game assets](Creating-Game-Assets). 
+
 ## Web Game Making Full Tutorials
 
 * [Phaser Platform Game Tutorial](https://phaser.io/tutorials/making-your-first-phaser-game)
@@ -44,11 +50,7 @@ You can hit remix on these games to look at the code and make your own version o
 * [Lands of LoRez- a game that fits into 32x32 pixels](https://gamejolt.com/games/lands-of-lorez/27439) 
 
 
-## Creating Game Assets
 
-One of the most engaging aspects of making Web Games is the diversity of the different things we need to make to include in our games. This can include sounds, graphics and of course our stories. 
-
-There is a wiki page which [lists resources and workshop tips for creating game assets](Creating-Game-Assets). 
 
 
 
