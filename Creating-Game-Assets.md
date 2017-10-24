@@ -13,7 +13,7 @@ There are many FLOSS tools which can support the creation of game assets. Using 
 * [BFXR](http://www.bfxr.net/) 
 
 
-### [Game Art Gallery and Tips](Game-Art-Gallery-and-Tips) 
+## [Game Art Gallery and Tips](Game-Art-Gallery-and-Tips) 
 
 This page is our hall for fame for Pixel Art and other forms of game art. Not only does it contain inspiring examples, and tutorials it also links to open assets to download and remix. [Game Art Gallery and Tips](Game-Art-Gallery-and-Tips) 
 
