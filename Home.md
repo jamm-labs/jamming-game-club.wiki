@@ -48,7 +48,7 @@ You can hit remix on these games to look at the code and make your own version o
 
 One of the most engaging aspects of making Web Games is the diversity of the different things we need to make to include in our games. This can include sounds, graphics and of course our stories. 
 
-There is a wiki page here which lists resources and workshop tips for creating game assets. 
+There is a wiki page which [lists resources and workshop tips for creating game assets](Creating-Game-Assets). 
 
 
 
