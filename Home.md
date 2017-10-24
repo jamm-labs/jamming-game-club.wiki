@@ -1,9 +1,17 @@
-Welcome to the mozilla_html5_game_clubs wiki!
-
 This is a Welcome page with links or suggested links to pages to contain all of the knowledge we create as part of our Game Making Clubs. 
 
 As you can see there are many different paths available to make useful things for games. So feel free to be drawn to your area of interest and help us out by adding information. 
 
+## Sharing Teaching and Learning Tips for Game Making Clubs 
+
+Issues include:
+
+* Helping learners transition from visual coding to text coding
+* Making our learning environment as accessible and appealing as possible 
+* Using physical assets to support concept learning. 
+* Working with complex real-life issues and making links with technology
+
+There is a [separate wiki page here with more information on this aspect of the club](Teaching-and-Learning-Tips-for-Game-Making-Clubs). 
 
 ## HTML5 Game Making Full Tutorials
 
@@ -41,16 +49,6 @@ You can hit remix on these games to look at the code and make your own version o
 
 * [Sonic Pi](http://sonic-pi.net/)
 * [BFXR](http://www.bfxr.net/) 
-
-### Sharing Teaching and Learning Tips for Game Making Clubs 
-
-Issues include:
-
-* Helping learners transition from visual coding to text coding
-* Making our learning environment as accessible and appealing as possible 
-* Using physical assets to support concept learning. 
-
-There is a [separate wiki page here with more information on this aspect of the club](Teaching-and-Learning-Tips-for-Game-Making-Clubs). 
 
 ## Links to other Useful Resources
 
