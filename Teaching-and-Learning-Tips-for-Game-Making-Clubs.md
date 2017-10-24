@@ -6,7 +6,7 @@ Some possible issues may include:
 *    Making our learning environment as accessible and appealing as possible
 *    Using physical assets to support concept learning and digital production of game assets
 
-## Existing Resources
+## Resources on Game Jams and Tinkering Environments
 
 * [Game Jam Guide](http://press.etc.cmu.edu/index.php/product/game-jam-guide/): Fantastic activities and some great tips on facilitation and game testing
 * [Designing for Tinkerability](https://web.media.mit.edu/~mres/papers/designing-for-tinkerability.pdf): This details Scratch as a tool for flexible experimental learning but the later part on P.17 about contexts for tinkerability is very interesting. 
