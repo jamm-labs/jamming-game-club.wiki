@@ -4,14 +4,18 @@ As you can see there are many different paths available to make useful things fo
 
 ## Sharing Teaching and Learning Tips for Game Making Clubs 
 
-Issues include:
+This projects aims to collect and collate useful information on issues including:
 
 * Helping learners transition from visual coding to text coding
 * Making our learning environment as accessible and appealing as possible 
 * Using physical assets to support concept learning. 
 * Working with complex real-life issues and making links with technology
 
+### Activities to support inclusive Club environments
+
 There is a [separate wiki page here with more information on this aspect of the club](Teaching-and-Learning-Tips-for-Game-Making-Clubs). 
+
+We are looking for contributions to our resource of activities. Please add it directly to our wiki (template to come), or [submit and issue with brief details and we'll get in touch](https://github.com/mickfuzz/mozilla-webgame-clubs/issues/new). 
 
 ## Creating Game Assets
 
