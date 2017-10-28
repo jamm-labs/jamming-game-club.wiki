@@ -25,4 +25,7 @@ One of the things we love as part of the Manchester Webgame Making Mozilla Club 
 
 * [Mozilla Teaching Activities](https://learning.mozilla.org/en-US/activities) A series of teaching activities for teaching (and learning) created by the Mozilla Foundation, covering everything from basic web literacy and privacy to JavaScript and hacking Minecraft. 
 
+* [EdLab Workshop Toolkit](https://edlabtoolkit.wordpress.com/): A resource to support running workshops in general with good icebreakers, and development games. 
+
+
 * [Introduction to Game Development for the Web](https://developer.mozilla.org/en-US/docs/Games/Introduction): This is a very comprehensive overview of the technologies involved in web games and some great tutorials. 
