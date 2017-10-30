@@ -45,6 +45,7 @@ You can hit remix on these games to look at the code and make your own version o
 ### Other Web Games
 
 * [Lands of LoRez- a game that fits into 32x32 pixels](https://gamejolt.com/games/lands-of-lorez/27439) 
+* [Paper Jam Entry by Dan](http://games.danhett.com/paperjam/)
 
 
 
