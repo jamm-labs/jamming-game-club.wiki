@@ -6,6 +6,7 @@ Our current project has a retro feel. This allows us to really get into the deta
 * [Scanning and resizing drawn backgrounds](Scanning-and-Resizing-Drawn-Backgrounds)
 * [Going Old School: Making Games With a Retro Aesthetic](https://gamedevelopment.tutsplus.com/articles/going-old-school-making-games-with-a-retro-aesthetic--gamedev-3567)
 * [Less Milk Blog on simple pixel art](http://www.lessmilk.com/tutorial/pixel-art-tips)
+* [Less Milk on animating a pixel art running figure](http://www.lessmilk.com/tutorial/pixel-art-run-cycle)
 
 ## Fun Pixel Art (ideally open to be remixed)
 
