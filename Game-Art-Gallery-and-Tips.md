@@ -5,6 +5,7 @@ Our current project has a retro feel. This allows us to really get into the deta
 * [ Creating a NES themed game and what rules they broke for the game Shovel Knight](https://www.gamasutra.com/blogs/DavidDAngelo/20140625/219383/Breaking_the_NES_for_Shovel_Knight.php)
 * [Scanning and resizing drawn backgrounds](Scanning-and-Resizing-Drawn-Backgrounds)
 * [Going Old School: Making Games With a Retro Aesthetic](https://gamedevelopment.tutsplus.com/articles/going-old-school-making-games-with-a-retro-aesthetic--gamedev-3567)
+* [Less Milk Blog on simple pixel art](http://www.lessmilk.com/tutorial/pixel-art-tips)
 
 ## Fun Pixel Art (ideally open to be remixed)
 
