@@ -24,6 +24,13 @@ One of the most engaging aspects of making Web Games is the diversity of the dif
 
 There is a wiki page which [lists resources and workshop tips for creating game assets](Creating-Game-Assets). 
 
+### Starter Games / Thimble Tutorials
+
+If you want to create a simple 'boilerplate' game in Thimble please add it here. 
+
+* [Phaser Platform Game Tutorial from Richard and Alvin](https://thimbleprojects.org/piratepete/334344/)
+* [2d Breakout Game in Phaser from End3r](https://thimbleprojects.org/piratepete/349227/)
+
 ## Web Game Making Full Tutorials
 
 * [Phaser Platform Game Tutorial](https://phaser.io/tutorials/making-your-first-phaser-game)
@@ -32,12 +39,7 @@ There is a wiki page which [lists resources and workshop tips for creating game 
 
 ## Web Games for Inspiration and Remixing
 
-### Starter Games / Thimble Tutorials
 
-If you want to create a simple 'boilerplate' game in Thimble please add it here. 
-
-* [Phaser Platform Game Tutorial from Richard and Alvin](https://thimbleprojects.org/piratepete/334344/)
-* [2d Breakout Game in Phaser from End3r](https://thimbleprojects.org/piratepete/349227/)
 
 
 ### Other Web Games in Thimble
