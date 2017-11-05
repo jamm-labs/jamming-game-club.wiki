@@ -31,15 +31,19 @@ There is a wiki page which [lists resources and workshop tips for creating game 
 * [Belen's Make a Platform Game tutorial](https://hacks.mozilla.org/2017/04/html5-games-workshop-make-a-platformer-game-with-javascript/)
 
 ## Web Games for Inspiration and Remixing
+
 ### Starter Games / Thimble Tutorials
 
 If you want to create a simple 'boilerplate' game in Thimble please add it here. 
 
 * [Phaser Platform Game Tutorial from Richard and Alvin](https://thimbleprojects.org/piratepete/334344/)
+* [2d Breakout Game in Phaser from End3r](https://thimbleprojects.org/piratepete/349227/)
 
-### Sample Games in Thimble
+
+### Other Web Games in Thimble
 
 You can hit remix on these games to look at the code and make your own version of them. 
+
 * [zNumbers by Emanuele Feronato](https://thimbleprojects.org/piratepete/334358/)
 
 ### Other Web Games
