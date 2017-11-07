@@ -28,7 +28,12 @@ There is a wiki page which [lists resources and workshop tips for creating game 
 
 If you want to create a simple 'boilerplate' game in Thimble please add it here. 
 
+**Beginner**
 * [Phaser Platform Game Tutorial from Richard and Alvin](https://thimbleprojects.org/piratepete/334344/)
+* [Flappy Bird Clone adapted from Less Milk](https://thimbleprojects.org/piratepete/334344/)https://thimbleprojects.org/piratepete/349253
+
+**Advanced**
+
 * [2d Breakout Game in Phaser from End3r](https://thimbleprojects.org/piratepete/349227/)
 
 ## Web Game Making Full Tutorials
