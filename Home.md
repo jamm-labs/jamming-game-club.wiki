@@ -26,11 +26,11 @@ There is a wiki page which [lists resources and workshop tips for creating game 
 
 ### Starter Games / Thimble Tutorials
 
-If you want to create a simple 'boilerplate' game in Thimble please add it here. 
+We are actively seeking simple 'boilerplate' games in Thimble to add to this list. 
 
 **Beginner**
 * [Phaser Platform Game Tutorial from Richard and Alvin](https://thimbleprojects.org/piratepete/334344/)
-* [Flappy Bird Clone adapted from Less Milk](https://thimbleprojects.org/piratepete/334344/)https://thimbleprojects.org/piratepete/349253
+* [Flappy Bird Clone adapted from Less Milk](https://thimbleprojects.org/piratepete/349253)
 
 **Advanced**
 
