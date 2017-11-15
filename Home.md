@@ -26,13 +26,18 @@ There is a wiki page which [lists resources and workshop tips for creating game 
 
 ### Starter Games / Thimble Tutorials
 
-We are actively seeking simple 'boilerplate' games in Thimble to add to this list. 
+We are actively seeking simple 'boilerplate' games in Thimble to add to this list. Be sure to hit remix.
 
-**Beginner**
+**Beginner Video Games**
 * [Phaser Platform Game Tutorial from Richard and Alvin](https://thimbleprojects.org/piratepete/334344/)
 * [Flappy Bird Clone adapted from Less Milk](https://thimbleprojects.org/piratepete/349253)
 
-**Advanced**
+**Beginner Puzzle Games**
+* [Privacy and Security Hacker Card Game](https://thimbleprojects.org/mozillalearning/308795/)
+* [Homework Excuse Generator](https://thimbleprojects.org/mozillalearning/11698/)
+
+
+**Advanced Video Games**
 
 * [2d Breakout Game in Phaser from End3r](https://thimbleprojects.org/piratepete/349227/)
 
