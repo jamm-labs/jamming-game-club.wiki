@@ -35,7 +35,7 @@ We are actively seeking simple 'boilerplate' games in Thimble to add to this lis
 **Beginner Puzzle Games**
 * [Privacy and Security Hacker Card Game](https://thimbleprojects.org/mozillalearning/308795/)
 * [Homework Excuse Generator](https://thimbleprojects.org/mozillalearning/11698/)
-
+* [Magic 8 Ball](https://codepen.io/codifiedconcepts/pen/vXgvQL)
 
 **Advanced Video Games**
 
