@@ -17,7 +17,7 @@ There is a wiki page which [lists resources and workshop tips for creating game 
 
 ## Sharing Teaching and Learning Tips for Game Making Clubs 
 
-There are starting [activities listed here](Teaching-and-Learning-Tips-for-Game-Making-Clubs). We are looking for contributions to our resource of activities. Please add it directly to our wiki (template to come), or [submit and issue with brief details and we'll get in touch](https://github.com/mickfuzz/mozilla-webgame-clubs/issues/new). 
+There are some [activities which support our game making approach listed here](Teaching-and-Learning-Tips-for-Game-Making-Clubs). If you have ideas for contributions to this page of resources, Please add it directly to our wiki (template to come), or [submit and issue with the resource details and we'll get it added](https://github.com/mickfuzz/mozilla-webgame-clubs/issues/new). 
 
 
 
