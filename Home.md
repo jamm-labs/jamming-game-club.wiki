@@ -10,10 +10,13 @@ There is a wiki page which [lists resources and workshop tips for creating game 
 
 ## Web Game Making Full Tutorials
 
-* [Flappy Bird Clone adapted from Less Milk](https://thimbleprojects.org/piratepete/349253)
-* [Phaser Platform Game Tutorial](https://phaser.io/tutorials/making-your-first-phaser-game)
-* [2D breakout game using Phaser](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_breakout_game_Phaser)
+
+* [Richard and Alvin's Phaser Platform Game Tutorial](https://phaser.io/tutorials/making-your-first-phaser-game)
+* [Andre's 2D breakout game using Phaser](https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_breakout_game_Phaser)
 * [Belen's Make a Platform Game tutorial](https://hacks.mozilla.org/2017/04/html5-games-workshop-make-a-platformer-game-with-javascript/)
+* [Andre's 2d Maze game on a Mobile](https://developer.mozilla.org/en-US/docs/Games/Tutorials/HTML5_Gamedev_Phaser_Device_Orientation)
+* [Andre's Monster want's Candy tutorial](https://gamedevelopment.tutsplus.com/tutorials/getting-started-with-phaser-building-monster-wants-candy--cms-21723)
+* [Thomas's Flappy Bird Clone adapted from Less Milk](http://www.lessmilk.com/tutorial/flappy-bird-phaser-1) - [play and remix here](https://thimbleprojects.org/piratepete/349253)
 
 ## Sharing Teaching and Learning Tips for Game Making Clubs 
 
