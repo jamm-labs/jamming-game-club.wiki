@@ -2,6 +2,10 @@ This is a Welcome page with links or suggested links to pages to contain all of 
 
 As you can see there are many different paths available to make useful things for games. So feel free to be drawn to your area of interest and help us out by adding information. 
 
+## Creating Games using Glitch
+
+Creating Games using online code playgrounds like the one at Glitch.com is our main focus of this project. We invite you to remix and make your own starter games to contribute to this project.  As such details of this are on our main [Welcome page here. ](https://github.com/webgameclubs/edlab-gamemakers-club) . 
+
 ## Creating Game Assets
 
 One of the most engaging aspects of making Web Games is the diversity of the different things we need to make to include in our games. This can include sounds, graphics and of course our stories. 
